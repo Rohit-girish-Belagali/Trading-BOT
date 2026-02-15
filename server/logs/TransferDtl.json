@@ -1,0 +1,11 @@
+{
+  "tokenIn": {
+    "amount": "36072563568880",
+    "tokenAddress": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+  },
+  "tokenOut": {
+    "amount": "22372319572267200530",
+    "tokenAddress": "0x4DD9077269Dd08899f2A9E73507125962b5BC87f"
+  },
+  "tokensTransfers": true
+}

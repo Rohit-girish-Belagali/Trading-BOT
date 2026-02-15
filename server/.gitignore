@@ -1,0 +1,10 @@
+db
+/db
+db/*
+/db/*
+
+.env
+node_modules
+package-lock.json
+
+mainnet.json
